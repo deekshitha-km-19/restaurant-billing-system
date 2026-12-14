@@ -1,0 +1,2212 @@
+7:41:34.098
+System
+Build
+ Render Start 
+07:41:35.688
+Backend
+Log
+ CONNECTED 
+07:41:36.654
+Backend
+Log
+ Server restarting... 
+07:41:36.654
+Backend
+Log
+ Server stopped. 
+07:41:36.654
+Backend
+Log
+ Server started on port 3000. 
+07:41:36.654
+Backend
+Log
+ Pre-warming 1 paths...
+  
+  > react-example@0.0.0 dev
+  > tsx server.ts --port 3000 --host 0.0.0.0
+  
+  (!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+    - `__dirname` (vite.config.ts:22:40). Use `import.meta.dirname` instead
+  Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+  Aurelia Bistro POS server running on http://0.0.0.0:3000 
+07:41:36.654
+Backend
+Log
+ Pre-warming completed. 
+07:41:37.016
+System
+Build
+ Render End 
+07:41:37.069
+App
+Debug
+ [vite] connecting... 
+07:41:41.693
+Backend
+Error
+ Unexpected error on idle SQL pool client: Error: Connection terminated unexpectedly 
+07:41:41.751
+Backend
+Log
+ at Connection.<anonymous> (/app/applet/node_modules/pg/lib/client.js:204:73) 
+07:41:41.751
+Backend
+Log
+ at Object.onceWrapper (node:events:633:28) 
+07:41:41.751
+Backend
+Log
+ at Connection.emit (node:events:519:28) 
+07:41:41.751
+Backend
+Log
+ at Socket.<anonymous> (/app/applet/node_modules/pg/lib/connection.js:64:12) 
+07:41:41.751
+Backend
+Log
+ at Socket.emit (node:events:519:28) 
+07:41:41.751
+Backend
+Log
+ at Pipe.<anonymous> (node:net:347:12) { 
+07:41:41.751
+Backend
+Log
+ client: Client { 
+07:41:41.751
+Backend
+Error
+ _events: [Object: null prototype] { error: [Function (anonymous)] }, 
+07:41:41.751
+Backend
+Log
+ _eventsCount: 1, 
+07:41:41.751
+Backend
+Log
+ _maxListeners: undefined, 
+07:41:41.751
+Backend
+Log
+ database: 'cloud_sql_development_database', 
+07:41:41.752
+Backend
+Log
+ port: 5432, 
+07:41:41.752
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:41.752
+Backend
+Log
+ replication: undefined, 
+07:41:41.752
+Backend
+Log
+ _Promise: [Function: Promise], 
+07:41:41.752
+Backend
+Log
+ _types: TypeOverrides { _types: [Object], text: {}, binary: {} }, 
+07:41:41.752
+Backend
+Log
+ _ending: true, 
+07:41:41.752
+Backend
+Log
+ _ended: true, 
+07:41:41.752
+Backend
+Log
+ _connecting: false, 
+07:41:41.752
+Backend
+Log
+ _connected: true, 
+07:41:41.752
+Backend
+Error
+ _connectionError: false, 
+07:41:41.752
+Backend
+Log
+ _timerArgs: undefined, 
+07:41:41.752
+Backend
+Log
+ _repeat: null, 
+07:41:41.752
+Backend
+Log
+ _destroyed: true, 
+07:41:41.752
+Backend
+Log
+ [Symbol(refed)]: false, 
+07:41:41.752
+Backend
+Log
+ [Symbol(kHasPrimitive)]: false, 
+07:41:41.752
+Backend
+Log
+ [Symbol(asyncId)]: 1105, 
+07:41:41.752
+Backend
+Log
+ [Symbol(triggerId)]: 0, 
+07:41:41.752
+Backend
+Log
+ [Symbol(kAsyncContextFrame)]: undefined 
+07:41:41.752
+Backend
+Log
+ }, 
+07:41:41.752
+Backend
+Log
+ saslSession: null, 
+07:41:41.752
+Backend
+Log
+ release: [Function (anonymous)], 
+07:41:41.752
+Backend
+Log
+ readyForQuery: true, 
+07:41:41.752
+Backend
+Log
+ hasExecuted: true, 
+07:41:41.752
+Backend
+Log
+ _poolUseCount: 8, 
+07:41:41.752
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:41.752
+Backend
+Log
+ } 
+07:41:41.752
+Backend
+Log
+ } 
+07:41:41.752
+Backend
+Error
+ Unexpected error on idle SQL pool client: Error: Connection terminated unexpectedly 
+07:41:41.752
+Backend
+Log
+ at Connection.<anonymous> (/app/applet/node_modules/pg/lib/client.js:204:73) 
+07:41:41.752
+Backend
+Log
+ at Object.onceWrapper (node:events:633:28) 
+07:41:41.752
+Backend
+Log
+ at Connection.emit (node:events:519:28) 
+07:41:41.752
+Backend
+Log
+ at Socket.<anonymous> (/app/applet/node_modules/pg/lib/connection.js:64:12) 
+07:41:41.752
+Backend
+Log
+ at Socket.emit (node:events:519:28) 
+07:41:41.752
+Backend
+Log
+ at Pipe.<anonymous> (node:net:347:12) { 
+07:41:41.752
+Backend
+Log
+ client: Client { 
+07:41:41.752
+Backend
+Error
+ _events: [Object: null prototype] { error: [Function (anonymous)] }, 
+07:41:41.753
+Backend
+Log
+ _eventsCount: 1, 
+07:41:41.753
+Backend
+Log
+ _maxListeners: undefined, 
+07:41:41.753
+Backend
+Log
+ connectionParameters: ConnectionParameters { 
+07:41:41.753
+Backend
+Log
+ user: 'ai_studio_app_user', 
+07:41:41.753
+Backend
+Log
+ database: 'cloud_sql_development_database', 
+07:41:41.753
+Backend
+Log
+ port: 5432, 
+07:41:41.753
+Backend
+Log
+ _queryable: false, 
+07:41:41.753
+Backend
+Log
+ _activeQuery: null, 
+07:41:41.753
+Backend
+Log
+ _txStatus: 'I', 
+07:41:41.753
+Backend
+Log
+ enableChannelBinding: false, 
+07:41:41.753
+Backend
+Log
+ scramMaxIterations: 100000, 
+07:41:41.753
+Backend
+Log
+ connection: Connection { 
+07:41:41.753
+Backend
+Log
+ _events: [Object: null prototype], 
+07:41:41.753
+Backend
+Log
+ _eventsCount: 22, 
+07:41:41.753
+Backend
+Log
+ _maxListeners: undefined, 
+07:41:41.753
+Backend
+Log
+ stream: [Socket], 
+07:41:41.753
+Backend
+Log
+ _keepAlive: false, 
+07:41:41.753
+Backend
+Log
+ _keepAliveInitialDelayMillis: 0, 
+07:41:41.753
+Backend
+Log
+ parsedStatements: {}, 
+07:41:41.753
+Backend
+Log
+ submittedNamedStatements: {}, 
+07:41:41.753
+Backend
+Log
+ ssl: false, 
+07:41:41.753
+Backend
+Log
+ sslNegotiation: 'postgres', 
+07:41:41.753
+Backend
+Log
+ _ending: false, 
+07:41:41.753
+Backend
+Log
+ _emitMessage: false, 
+07:41:41.882
+Backend
+Log
+ _connecting: true, 
+07:41:41.882
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:41.882
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:41.882
+Backend
+Log
+ }, 
+07:41:41.882
+Backend
+Log
+ _queryQueue: [], 
+07:41:41.882
+Backend
+Log
+ _timerArgs: undefined, 
+07:41:41.882
+Backend
+Log
+ _repeat: null, 
+07:41:41.882
+Backend
+Log
+ _destroyed: true, 
+07:41:41.882
+Backend
+Log
+ [Symbol(refed)]: false, 
+07:41:41.882
+Backend
+Log
+ [Symbol(kHasPrimitive)]: false, 
+07:41:41.882
+Backend
+Log
+ [Symbol(asyncId)]: 1084, 
+07:41:41.882
+Backend
+Log
+ [Symbol(triggerId)]: 0, 
+07:41:41.882
+Backend
+Log
+ [Symbol(kAsyncContextFrame)]: undefined 
+07:41:41.882
+Backend
+Log
+ }, 
+07:41:41.882
+Backend
+Log
+ saslSession: null, 
+07:41:41.882
+Backend
+Log
+ release: [Function (anonymous)], 
+07:41:41.882
+Backend
+Log
+ readyForQuery: true, 
+07:41:41.882
+Backend
+Log
+ hasExecuted: true, 
+07:41:41.882
+Backend
+Log
+ _poolUseCount: 6, 
+07:41:41.882
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:41.882
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:41.882
+Backend
+Log
+ isDomainSocket: true, 
+07:41:41.882
+Backend
+Log
+ application_name: undefined, 
+07:41:41.882
+Backend
+Log
+ fallback_application_name: undefined, 
+07:41:41.882
+Backend
+Log
+ statement_timeout: false, 
+07:41:41.882
+Backend
+Log
+ lock_timeout: false, 
+07:41:41.882
+Backend
+Log
+ idle_in_transaction_session_timeout: false, 
+07:41:41.882
+Backend
+Log
+ query_timeout: false, 
+07:41:41.882
+Backend
+Log
+ connect_timeout: 15 
+07:41:41.882
+Backend
+Log
+ }, 
+07:41:41.882
+Backend
+Log
+ user: 'ai_studio_app_user', 
+07:41:41.882
+Backend
+Log
+ database: 'cloud_sql_development_database', 
+07:41:41.882
+Backend
+Log
+ port: 5432, 
+07:41:41.882
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:41.882
+Backend
+Log
+ replication: undefined, 
+07:41:41.882
+Backend
+Log
+ _Promise: [Function: Promise], 
+07:41:41.882
+Backend
+Log
+ _events: [Object: null prototype], 
+07:41:41.882
+Backend
+Log
+ _eventsCount: 22, 
+07:41:41.882
+Backend
+Log
+ _maxListeners: undefined, 
+07:41:41.882
+Backend
+Log
+ stream: [Socket], 
+07:41:41.882
+Backend
+Log
+ _keepAlive: false, 
+07:41:41.882
+Backend
+Log
+ _keepAliveInitialDelayMillis: 0, 
+07:41:41.882
+Backend
+Log
+ parsedStatements: {}, 
+07:41:41.882
+Backend
+Log
+ submittedNamedStatements: {}, 
+07:41:41.882
+Backend
+Log
+ ssl: false, 
+07:41:41.882
+Backend
+Log
+ sslNegotiation: 'postgres', 
+07:41:41.882
+Backend
+Log
+ _ending: false, 
+07:41:41.882
+Backend
+Log
+ _emitMessage: false, 
+07:41:41.882
+Backend
+Log
+ _connecting: true, 
+07:41:41.882
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:41.882
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:41.882
+Backend
+Log
+ }, 
+07:41:41.882
+Backend
+Log
+ _queryQueue: [], 
+07:41:41.882
+Backend
+Log
+ _sentQueryQueue: [], 
+07:41:41.882
+Backend
+Log
+ [Symbol(refed)]: false, 
+07:41:41.882
+Backend
+Log
+ [Symbol(kHasPrimitive)]: false, 
+07:41:41.882
+Backend
+Log
+ [Symbol(asyncId)]: 1265, 
+07:41:41.882
+Backend
+Log
+ [Symbol(triggerId)]: 1242, 
+07:41:41.882
+Backend
+Log
+ [Symbol(kAsyncContextFrame)]: undefined 
+07:41:41.882
+Backend
+Log
+ }, 
+07:41:41.882
+Backend
+Log
+ saslSession: null, 
+07:41:41.882
+Backend
+Log
+ release: [Function (anonymous)], 
+07:41:41.882
+Backend
+Log
+ readyForQuery: true, 
+07:41:41.882
+Backend
+Log
+ hasExecuted: true, 
+07:41:41.882
+Backend
+Log
+ _poolUseCount: 1, 
+07:41:41.882
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:41.882
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:41.882
+Backend
+Log
+ } 
+07:41:41.882
+Backend
+Log
+ } 
+07:41:41.882
+Backend
+Error
+ Unexpected error on idle SQL pool client: Error: Connection terminated unexpectedly 
+07:41:41.882
+Backend
+Log
+ at Connection.<anonymous> (/app/applet/node_modules/pg/lib/client.js:204:73) 
+07:41:41.882
+Backend
+Log
+ at Object.onceWrapper (node:events:633:28) 
+07:41:41.882
+Backend
+Log
+ port: 5432, 
+07:41:41.882
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:41.882
+Backend
+Log
+ binary: false, 
+07:41:41.882
+Backend
+Log
+ options: undefined, 
+07:41:41.883
+Backend
+Log
+ ssl: false, 
+07:41:41.883
+Backend
+Log
+ sslnegotiation: undefined, 
+07:41:41.883
+Backend
+Log
+ client_encoding: '', 
+07:41:41.883
+Backend
+Log
+ replication: undefined, 
+07:41:41.883
+Backend
+Log
+ isDomainSocket: true, 
+07:41:41.883
+Backend
+Log
+ application_name: undefined, 
+07:41:41.883
+Backend
+Log
+ fallback_application_name: undefined, 
+07:41:41.883
+Backend
+Log
+ statement_timeout: false, 
+07:41:41.883
+Backend
+Log
+ lock_timeout: false, 
+07:41:41.883
+Backend
+Log
+ idle_in_transaction_session_timeout: false, 
+07:41:41.883
+Backend
+Log
+ query_timeout: false, 
+07:41:41.883
+Backend
+Log
+ connect_timeout: 15 
+07:41:41.883
+Backend
+Log
+ }, 
+07:41:41.883
+Backend
+Log
+ ssl: false, 
+07:41:41.883
+Backend
+Log
+ sslNegotiation: 'postgres', 
+07:41:41.883
+Backend
+Log
+ _ending: false, 
+07:41:41.883
+Backend
+Log
+ _emitMessage: false, 
+07:41:41.883
+Backend
+Log
+ _connecting: true, 
+07:41:41.883
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:41.883
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:41.883
+Backend
+Log
+ }, 
+07:41:41.883
+Backend
+Log
+ _queryQueue: [], 
+07:41:41.883
+Backend
+Log
+ _sentQueryQueue: [], 
+07:41:41.883
+Backend
+Log
+ pipeline: false, 
+07:41:41.883
+Backend
+Log
+ binary: false, 
+07:41:41.883
+Backend
+Log
+ processID: 47981, 
+07:41:41.883
+Backend
+Log
+ secretKey: -1291091373, 
+07:41:41.883
+Backend
+Log
+ ssl: false, 
+07:41:41.883
+Backend
+Log
+ sslNegotiation: 'postgres', 
+07:41:41.883
+Backend
+Log
+ _connectionTimeoutMillis: 15000, 
+07:41:41.883
+Backend
+Log
+ _connectionCallback: null, 
+07:41:41.883
+Backend
+Log
+ _timerArgs: undefined, 
+07:41:41.883
+Backend
+Log
+ _repeat: null, 
+07:41:41.883
+Backend
+Log
+ _destroyed: true, 
+07:41:41.883
+Backend
+Log
+ [Symbol(refed)]: false, 
+07:41:41.883
+Backend
+Log
+ [Symbol(kHasPrimitive)]: false, 
+07:41:41.883
+Backend
+Log
+ [Symbol(asyncId)]: 1260, 
+07:41:41.883
+Backend
+Log
+ [Symbol(triggerId)]: 1240, 
+07:41:42.015
+Backend
+Log
+ [Symbol(kAsyncContextFrame)]: undefined 
+07:41:42.015
+Backend
+Log
+ }, 
+07:41:42.016
+Backend
+Log
+ saslSession: null, 
+07:41:42.016
+Backend
+Log
+ release: [Function (anonymous)], 
+07:41:42.016
+Backend
+Log
+ readyForQuery: true, 
+07:41:42.016
+Backend
+Log
+ hasExecuted: true, 
+07:41:42.016
+Backend
+Log
+ _poolUseCount: 1, 
+07:41:42.016
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:42.016
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:42.016
+Backend
+Log
+ } 
+07:41:42.016
+Backend
+Log
+ } 
+07:41:42.016
+Backend
+Error
+ Unexpected error on idle SQL pool client: Error: Connection terminated unexpectedly 
+07:41:42.016
+Backend
+Log
+ at Connection.<anonymous> (/app/applet/node_modules/pg/lib/client.js:204:73) 
+07:41:42.016
+Backend
+Log
+ idle_in_transaction_session_timeout: false, 
+07:41:42.016
+Backend
+Log
+ query_timeout: false, 
+07:41:42.016
+Backend
+Log
+ connect_timeout: 15 
+07:41:42.016
+Backend
+Log
+ }, 
+07:41:42.016
+Backend
+Log
+ user: 'ai_studio_app_user', 
+07:41:42.016
+Backend
+Log
+ database: 'cloud_sql_development_database', 
+07:41:42.016
+Backend
+Log
+ port: 5432, 
+07:41:42.016
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:42.016
+Backend
+Log
+ replication: undefined, 
+07:41:42.016
+Backend
+Log
+ _Promise: [Function: Promise], 
+07:41:42.016
+Backend
+Log
+ _types: TypeOverrides { _types: [Object], text: {}, binary: {} }, 
+07:41:42.016
+Backend
+Log
+ _ending: true, 
+07:41:42.016
+Backend
+Log
+ _ended: true, 
+07:41:42.016
+Backend
+Log
+ _connecting: false, 
+07:41:42.016
+Backend
+Log
+ _connected: true, 
+07:41:42.016
+Backend
+Error
+ _connectionError: false, 
+07:41:42.016
+Backend
+Log
+ _ending: false, 
+07:41:42.016
+Backend
+Log
+ _emitMessage: false, 
+07:41:42.016
+Backend
+Log
+ _connecting: true, 
+07:41:42.016
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:42.016
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:42.135
+Backend
+Log
+ }, 
+07:41:42.135
+Backend
+Log
+ _queryQueue: [], 
+07:41:42.135
+Backend
+Log
+ _sentQueryQueue: [], 
+07:41:42.135
+Backend
+Log
+ pipeline: false, 
+07:41:42.135
+Backend
+Log
+ binary: false, 
+07:41:42.135
+Backend
+Log
+ processID: 47978, 
+07:41:42.135
+Backend
+Log
+ secretKey: -1605380890, 
+07:41:42.135
+Backend
+Log
+ ssl: false, 
+07:41:42.135
+Backend
+Log
+ sslNegotiation: 'postgres', 
+07:41:42.135
+Backend
+Log
+ _connectionTimeoutMillis: 15000, 
+07:41:42.135
+Backend
+Log
+ _connectionCallback: null, 
+07:41:42.135
+Backend
+Log
+ connectionTimeoutHandle: Timeout { 
+07:41:42.135
+Backend
+Log
+ _idleTimeout: -1, 
+07:41:42.135
+Backend
+Log
+ _idlePrev: null, 
+07:41:42.135
+Backend
+Log
+ _poolUseCount: 7, 
+07:41:42.135
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:42.135
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:42.135
+Backend
+Log
+ } 
+07:41:42.135
+Backend
+Log
+ } 
+07:41:42.135
+Backend
+Error
+ Unexpected error on idle SQL pool client: Error: Connection terminated unexpectedly 
+07:41:42.135
+Backend
+Log
+ at Connection.<anonymous> (/app/applet/node_modules/pg/lib/client.js:204:73) 
+07:41:42.135
+Backend
+Log
+ at Object.onceWrapper (node:events:633:28) 
+07:41:42.135
+Backend
+Log
+ at Connection.emit (node:events:519:28) 
+07:41:42.135
+Backend
+Log
+ at Socket.<anonymous> (/app/applet/node_modules/pg/lib/connection.js:64:12) 
+07:41:42.135
+Backend
+Log
+ at Socket.emit (node:events:519:28) 
+07:41:42.135
+Backend
+Log
+ at Pipe.<anonymous> (node:net:347:12) { 
+07:41:42.135
+Backend
+Log
+ client: Client { 
+07:41:42.135
+Backend
+Error
+ _events: [Object: null prototype] { error: [Function (anonymous)] }, 
+07:41:42.135
+Backend
+Log
+ _eventsCount: 1, 
+07:41:42.135
+Backend
+Log
+ _maxListeners: undefined, 
+07:41:42.135
+Backend
+Log
+ connectionParameters: ConnectionParameters { 
+07:41:42.135
+Backend
+Log
+ }, 
+07:41:42.135
+Backend
+Log
+ user: 'ai_studio_app_user', 
+07:41:42.135
+Backend
+Log
+ database: 'cloud_sql_development_database', 
+07:41:42.135
+Backend
+Log
+ port: 5432, 
+07:41:42.135
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:42.135
+Backend
+Log
+ replication: undefined, 
+07:41:42.135
+Backend
+Log
+ _Promise: [Function: Promise], 
+07:41:42.135
+Backend
+Log
+ _types: TypeOverrides { _types: [Object], text: {}, binary: {} }, 
+07:41:42.135
+Backend
+Log
+ _ending: true, 
+07:41:42.135
+Backend
+Log
+ _ended: true, 
+07:41:42.135
+Backend
+Log
+ _connecting: false, 
+07:41:42.135
+Backend
+Log
+ _connected: true, 
+07:41:42.135
+Backend
+Error
+ _connectionError: false, 
+07:41:42.135
+Backend
+Log
+ _queryable: false, 
+07:41:42.135
+Backend
+Log
+ _activeQuery: null, 
+07:41:42.135
+Backend
+Log
+ _txStatus: 'I', 
+07:41:42.135
+Backend
+Log
+ enableChannelBinding: false, 
+07:41:42.135
+Backend
+Log
+ sslNegotiation: 'postgres', 
+07:41:42.135
+Backend
+Log
+ _ending: false, 
+07:41:42.135
+Backend
+Log
+ _emitMessage: false, 
+07:41:42.135
+Backend
+Log
+ _connecting: true, 
+07:41:42.135
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:42.135
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:42.135
+Backend
+Log
+ }, 
+07:41:42.136
+Backend
+Log
+ _queryQueue: [], 
+07:41:42.136
+Backend
+Log
+ _sentQueryQueue: [], 
+07:41:42.136
+Backend
+Log
+ pipeline: false, 
+07:41:42.136
+Backend
+Log
+ binary: false, 
+07:41:42.136
+Backend
+Log
+ processID: 47977, 
+07:41:42.136
+Backend
+Log
+ secretKey: -1794652115, 
+07:41:42.136
+Backend
+Log
+ ssl: false, 
+07:41:42.136
+Backend
+Log
+ sslNegotiation: 'postgres', 
+07:41:42.136
+Backend
+Log
+ _connectionTimeoutMillis: 15000, 
+07:41:42.136
+Backend
+Log
+ _connectionCallback: null, 
+07:41:42.136
+Backend
+Log
+ connectionTimeoutHandle: Timeout { 
+07:41:42.136
+Backend
+Log
+ }, 
+07:41:42.307
+Backend
+Log
+ saslSession: null, 
+07:41:42.307
+Backend
+Log
+ release: [Function (anonymous)], 
+07:41:42.307
+Backend
+Log
+ readyForQuery: true, 
+07:41:42.307
+Backend
+Log
+ hasExecuted: true, 
+07:41:42.307
+Backend
+Log
+ _poolUseCount: 7, 
+07:41:42.307
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:42.307
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:42.307
+Backend
+Log
+ } 
+07:41:42.307
+Backend
+Log
+ } 
+07:41:42.308
+Backend
+Error
+ Unexpected error on idle SQL pool client: Error: Connection terminated unexpectedly 
+07:41:42.308
+Backend
+Log
+ at Connection.<anonymous> (/app/applet/node_modules/pg/lib/client.js:204:73) 
+07:41:42.308
+Backend
+Log
+ at Object.onceWrapper (node:events:633:28) 
+07:41:42.308
+Backend
+Log
+ at Connection.emit (node:events:519:28) 
+07:41:42.308
+Backend
+Log
+ at Socket.<anonymous> (/app/applet/node_modules/pg/lib/connection.js:64:12) 
+07:41:42.308
+Backend
+Log
+ at Socket.emit (node:events:519:28) 
+07:41:42.308
+Backend
+Log
+ at Pipe.<anonymous> (node:net:347:12) { 
+07:41:42.308
+Backend
+Log
+ client: Client { 
+07:41:42.308
+Backend
+Error
+ _events: [Object: null prototype] { error: [Function (anonymous)] }, 
+07:41:42.308
+Backend
+Log
+ _eventsCount: 1, 
+07:41:42.308
+Backend
+Log
+ _maxListeners: undefined, 
+07:41:42.308
+Backend
+Log
+ port: 5432, 
+07:41:42.308
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:42.308
+Backend
+Log
+ binary: false, 
+07:41:42.308
+Backend
+Log
+ options: undefined, 
+07:41:42.308
+Backend
+Log
+ ssl: false, 
+07:41:42.308
+Backend
+Log
+ sslnegotiation: undefined, 
+07:41:42.308
+Backend
+Log
+ client_encoding: '', 
+07:41:42.308
+Backend
+Log
+ replication: undefined, 
+07:41:42.308
+Backend
+Log
+ isDomainSocket: true, 
+07:41:42.308
+Backend
+Log
+ application_name: undefined, 
+07:41:42.308
+Backend
+Log
+ fallback_application_name: undefined, 
+07:41:42.308
+Backend
+Log
+ statement_timeout: false, 
+07:41:42.308
+Backend
+Log
+ lock_timeout: false, 
+07:41:42.308
+Backend
+Log
+ idle_in_transaction_session_timeout: false, 
+07:41:42.308
+Backend
+Log
+ query_timeout: false, 
+07:41:42.308
+Backend
+Log
+ connect_timeout: 15 
+07:41:42.308
+Backend
+Log
+ }, 
+07:41:42.308
+Backend
+Log
+ user: 'ai_studio_app_user', 
+07:41:42.308
+Backend
+Log
+ database: 'cloud_sql_development_database', 
+07:41:42.308
+Backend
+Log
+ port: 5432, 
+07:41:42.308
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:42.308
+Backend
+Log
+ replication: undefined, 
+07:41:42.308
+Backend
+Log
+ _Promise: [Function: Promise], 
+07:41:42.308
+Backend
+Log
+ _types: TypeOverrides { _types: [Object], text: {}, binary: {} }, 
+07:41:42.308
+Backend
+Log
+ _ending: true, 
+07:41:42.308
+Backend
+Log
+ _ended: true, 
+07:41:42.308
+Backend
+Log
+ _maxListeners: undefined, 
+07:41:42.308
+Backend
+Log
+ stream: [Socket], 
+07:41:42.308
+Backend
+Log
+ _keepAlive: false, 
+07:41:42.308
+Backend
+Log
+ _keepAliveInitialDelayMillis: 0, 
+07:41:42.308
+Backend
+Log
+ parsedStatements: {}, 
+07:41:42.308
+Backend
+Log
+ submittedNamedStatements: {}, 
+07:41:42.308
+Backend
+Log
+ ssl: false, 
+07:41:42.308
+Backend
+Log
+ sslNegotiation: 'postgres', 
+07:41:42.308
+Backend
+Log
+ _ending: false, 
+07:41:42.308
+Backend
+Log
+ _emitMessage: false, 
+07:41:42.308
+Backend
+Log
+ _connecting: true, 
+07:41:42.308
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:42.308
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:42.308
+Backend
+Log
+ }, 
+07:41:42.308
+Backend
+Log
+ _queryQueue: [], 
+07:41:42.308
+Backend
+Log
+ _sentQueryQueue: [], 
+07:41:42.308
+Backend
+Log
+ _idleNext: null, 
+07:41:42.308
+Backend
+Log
+ _idleStart: 10210, 
+07:41:42.308
+Backend
+Log
+ _onTimeout: null, 
+07:41:42.308
+Backend
+Log
+ _timerArgs: undefined, 
+07:41:42.308
+Backend
+Log
+ _repeat: null, 
+07:41:42.308
+Backend
+Log
+ _destroyed: true, 
+07:41:42.308
+Backend
+Log
+ [Symbol(refed)]: false, 
+07:41:42.308
+Backend
+Log
+ [Symbol(kHasPrimitive)]: false, 
+07:41:42.308
+Backend
+Log
+ [Symbol(asyncId)]: 1255, 
+07:41:42.308
+Backend
+Log
+ [Symbol(triggerId)]: 1238, 
+07:41:42.308
+Backend
+Log
+ [Symbol(kAsyncContextFrame)]: undefined 
+07:41:42.308
+Backend
+Log
+ }, 
+07:41:42.308
+Backend
+Log
+ saslSession: null, 
+07:41:42.308
+Backend
+Log
+ release: [Function (anonymous)], 
+07:41:42.308
+Backend
+Log
+ at Pipe.<anonymous> (node:net:347:12) { 
+07:41:42.308
+Backend
+Log
+ client: Client { 
+07:41:42.308
+Backend
+Error
+ _events: [Object: null prototype] { error: [Function (anonymous)] }, 
+07:41:42.308
+Backend
+Log
+ _eventsCount: 1, 
+07:41:42.308
+Backend
+Log
+ _maxListeners: undefined, 
+07:41:42.308
+Backend
+Log
+ connectionParameters: ConnectionParameters { 
+07:41:42.308
+Backend
+Log
+ user: 'ai_studio_app_user', 
+07:41:42.308
+Backend
+Log
+ database: 'cloud_sql_development_database', 
+07:41:42.308
+Backend
+Log
+ port: 5432, 
+07:41:42.308
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:42.308
+Backend
+Log
+ binary: false, 
+07:41:42.308
+Backend
+Log
+ options: undefined, 
+07:41:42.308
+Backend
+Log
+ ssl: false, 
+07:41:42.308
+Backend
+Log
+ sslnegotiation: undefined, 
+07:41:42.308
+Backend
+Log
+ client_encoding: '', 
+07:41:42.308
+Backend
+Log
+ replication: undefined, 
+07:41:42.308
+Backend
+Log
+ isDomainSocket: true, 
+07:41:42.308
+Backend
+Log
+ idle_in_transaction_session_timeout: false, 
+07:41:42.308
+Backend
+Log
+ query_timeout: false, 
+07:41:42.308
+Backend
+Log
+ connect_timeout: 15 
+07:41:42.309
+Backend
+Log
+ }, 
+07:41:42.309
+Backend
+Log
+ user: 'ai_studio_app_user', 
+07:41:42.309
+Backend
+Log
+ database: 'cloud_sql_development_database', 
+07:41:42.309
+Backend
+Log
+ port: 5432, 
+07:41:42.309
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:42.309
+Backend
+Log
+ replication: undefined, 
+07:41:42.309
+Backend
+Log
+ _Promise: [Function: Promise], 
+07:41:42.309
+Backend
+Log
+ _types: TypeOverrides { _types: [Object], text: {}, binary: {} }, 
+07:41:42.309
+Backend
+Log
+ _connectionCallback: null, 
+07:41:42.309
+Backend
+Log
+ connectionTimeoutHandle: Timeout { 
+07:41:42.309
+Backend
+Log
+ _idleTimeout: -1, 
+07:41:42.309
+Backend
+Log
+ _idlePrev: null, 
+07:41:42.309
+Backend
+Log
+ _idleNext: null, 
+07:41:42.309
+Backend
+Log
+ _idleStart: 9975, 
+07:41:42.309
+Backend
+Log
+ _onTimeout: null, 
+07:41:42.309
+Backend
+Log
+ _timerArgs: undefined, 
+07:41:42.309
+Backend
+Log
+ _repeat: null, 
+07:41:42.309
+Backend
+Log
+ _destroyed: true, 
+07:41:42.309
+Backend
+Log
+ [Symbol(refed)]: false, 
+07:41:42.309
+Backend
+Log
+ [Symbol(kHasPrimitive)]: false, 
+07:41:42.309
+Backend
+Log
+ [Symbol(asyncId)]: 1114, 
+07:41:42.309
+Backend
+Log
+ [Symbol(triggerId)]: 0, 
+07:41:42.309
+Backend
+Log
+ [Symbol(kAsyncContextFrame)]: undefined 
+07:41:42.309
+Backend
+Log
+ at Object.onceWrapper (node:events:633:28) 
+07:41:42.309
+Backend
+Log
+ at Connection.emit (node:events:519:28) 
+07:41:42.309
+Backend
+Log
+ at Socket.<anonymous> (/app/applet/node_modules/pg/lib/connection.js:64:12) 
+07:41:42.309
+Backend
+Log
+ at Socket.emit (node:events:519:28) 
+07:41:42.309
+Backend
+Log
+ at Pipe.<anonymous> (node:net:347:12) { 
+07:41:42.309
+Backend
+Log
+ client: Client { 
+07:41:42.309
+Backend
+Error
+ _events: [Object: null prototype] { error: [Function (anonymous)] }, 
+07:41:42.309
+Backend
+Log
+ _eventsCount: 1, 
+07:41:42.309
+Backend
+Log
+ _maxListeners: undefined, 
+07:41:42.309
+Backend
+Log
+ connectionParameters: ConnectionParameters { 
+07:41:42.309
+Backend
+Log
+ user: 'ai_studio_app_user', 
+07:41:42.309
+Backend
+Log
+ database: 'cloud_sql_development_database', 
+07:41:42.309
+Backend
+Log
+ port: 5432, 
+07:41:42.309
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:42.309
+Backend
+Log
+ binary: false, 
+07:41:42.309
+Backend
+Log
+ options: undefined, 
+07:41:42.309
+Backend
+Log
+ ssl: false, 
+07:41:42.309
+Backend
+Log
+ port: 5432, 
+07:41:42.309
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:42.309
+Backend
+Log
+ replication: undefined, 
+07:41:42.309
+Backend
+Log
+ _Promise: [Function: Promise], 
+07:41:42.309
+Backend
+Log
+ _types: TypeOverrides { _types: [Object], text: {}, binary: {} }, 
+07:41:42.309
+Backend
+Log
+ _ending: true, 
+07:41:42.309
+Backend
+Log
+ _ended: true, 
+07:41:42.309
+Backend
+Log
+ _connecting: false, 
+07:41:42.309
+Backend
+Log
+ _connected: true, 
+07:41:42.309
+Backend
+Error
+ _connectionError: false, 
+07:41:42.309
+Backend
+Log
+ _queryable: false, 
+07:41:42.309
+Backend
+Log
+ _activeQuery: null, 
+07:41:42.309
+Backend
+Log
+ _txStatus: 'I', 
+07:41:42.309
+Backend
+Log
+ enableChannelBinding: false, 
+07:41:42.309
+Backend
+Log
+ scramMaxIterations: 100000, 
+07:41:42.309
+Backend
+Log
+ connection: Connection { 
+07:41:42.309
+Backend
+Log
+ parsedStatements: {}, 
+07:41:42.309
+Backend
+Log
+ submittedNamedStatements: {}, 
+07:41:42.309
+Backend
+Log
+ ssl: false, 
+07:41:42.309
+Backend
+Log
+ sslNegotiation: 'postgres', 
+07:41:42.309
+Backend
+Log
+ _ending: false, 
+07:41:42.309
+Backend
+Log
+ _emitMessage: false, 
+07:41:42.309
+Backend
+Log
+ _connecting: true, 
+07:41:42.309
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:42.309
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:42.309
+Backend
+Log
+ }, 
+07:41:42.309
+Backend
+Log
+ _queryQueue: [], 
+07:41:42.309
+Backend
+Log
+ _sentQueryQueue: [], 
+07:41:42.309
+Backend
+Log
+ pipeline: false, 
+07:41:42.309
+Backend
+Log
+ binary: false, 
+07:41:42.309
+Backend
+Log
+ processID: 47982, 
+07:41:42.309
+Backend
+Log
+ secretKey: -2739161, 
+07:41:42.309
+Backend
+Log
+ _idleTimeout: -1, 
+07:41:42.309
+Backend
+Log
+ _idlePrev: null, 
+07:41:42.309
+Backend
+Log
+ _idleNext: null, 
+07:41:42.309
+Backend
+Log
+ _idleStart: 10210, 
+07:41:42.309
+Backend
+Log
+ _onTimeout: null, 
+07:41:42.309
+Backend
+Log
+ _timerArgs: undefined, 
+07:41:42.310
+Backend
+Log
+ _repeat: null, 
+07:41:42.310
+Backend
+Log
+ _destroyed: true, 
+07:41:42.310
+Backend
+Log
+ [Symbol(refed)]: false, 
+07:41:42.310
+Backend
+Log
+ [Symbol(kHasPrimitive)]: false, 
+07:41:42.310
+Backend
+Log
+ [Symbol(asyncId)]: 1250, 
+07:41:42.310
+Backend
+Log
+ [Symbol(triggerId)]: 1236, 
+07:41:42.310
+Backend
+Log
+ [Symbol(kAsyncContextFrame)]: undefined 
+07:41:42.310
+Backend
+Log
+ }, 
+07:41:42.310
+Backend
+Log
+ saslSession: null, 
+07:41:42.310
+Backend
+Log
+ release: [Function (anonymous)], 
+07:41:42.310
+Backend
+Log
+ readyForQuery: true, 
+07:41:42.310
+Backend
+Log
+ hasExecuted: true, 
+07:41:42.310
+Backend
+Log
+ _poolUseCount: 1, 
+07:41:42.310
+Backend
+Error
+ Unexpected error on idle SQL pool client: Error: Connection terminated unexpectedly 
+07:41:42.310
+Backend
+Log
+ at Connection.<anonymous> (/app/applet/node_modules/pg/lib/client.js:204:73) 
+07:41:42.310
+Backend
+Log
+ at Object.onceWrapper (node:events:633:28) 
+07:41:42.310
+Backend
+Log
+ at Connection.emit (node:events:519:28) 
+07:41:42.310
+Backend
+Log
+ at Socket.<anonymous> (/app/applet/node_modules/pg/lib/connection.js:64:12) 
+07:41:42.310
+Backend
+Log
+ at Socket.emit (node:events:519:28) 
+07:41:42.310
+Backend
+Log
+ at Pipe.<anonymous> (node:net:347:12) { 
+07:41:42.310
+Backend
+Log
+ client: Client { 
+07:41:42.310
+Backend
+Error
+ _events: [Object: null prototype] { error: [Function (anonymous)] }, 
+07:41:42.310
+Backend
+Log
+ _eventsCount: 1, 
+07:41:42.310
+Backend
+Log
+ _maxListeners: undefined, 
+07:41:42.310
+Backend
+Log
+ connectionParameters: ConnectionParameters { 
+07:41:42.310
+Backend
+Log
+ user: 'ai_studio_app_user', 
+07:41:42.310
+Backend
+Log
+ database: 'cloud_sql_development_database', 
+07:41:42.310
+Backend
+Log
+ port: 5432, 
+07:41:42.310
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:42.310
+Backend
+Log
+ binary: false, 
+07:41:42.310
+Backend
+Log
+ options: undefined, 
+07:41:42.310
+Backend
+Log
+ ssl: false, 
+07:41:42.310
+Backend
+Log
+ sslnegotiation: undefined, 
+07:41:42.310
+Backend
+Log
+ client_encoding: '', 
+07:41:42.310
+Backend
+Log
+ user: 'ai_studio_app_user', 
+07:41:42.310
+Backend
+Log
+ database: 'cloud_sql_development_database', 
+07:41:42.310
+Backend
+Log
+ port: 5432, 
+07:41:42.310
+Backend
+Log
+ host: '/app/cloudsql/resounding-transformer-9q6d2:asia-southeast1:ai-studio-ec02d2a1', 
+07:41:42.310
+Backend
+Log
+ replication: undefined, 
+07:41:42.310
+Backend
+Log
+ _Promise: [Function: Promise], 
+07:41:42.310
+Backend
+Log
+ _types: TypeOverrides { _types: [Object], text: {}, binary: {} }, 
+07:41:42.310
+Backend
+Log
+ _ending: true, 
+07:41:42.310
+Backend
+Log
+ _ended: true, 
+07:41:42.311
+Backend
+Log
+ _connecting: false, 
+07:41:42.311
+Backend
+Log
+ _connected: true, 
+07:41:42.311
+Backend
+Error
+ _connectionError: false, 
+07:41:42.311
+Backend
+Log
+ _queryable: false, 
+07:41:42.311
+Backend
+Log
+ _activeQuery: null, 
+07:41:42.311
+Backend
+Log
+ _txStatus: 'I', 
+07:41:42.311
+Backend
+Log
+ enableChannelBinding: false, 
+07:41:42.311
+Backend
+Log
+ scramMaxIterations: 100000, 
+07:41:42.311
+Backend
+Log
+ _keepAliveInitialDelayMillis: 0, 
+07:41:42.311
+Backend
+Log
+ parsedStatements: {}, 
+07:41:42.311
+Backend
+Log
+ submittedNamedStatements: {}, 
+07:41:42.311
+Backend
+Log
+ ssl: false, 
+07:41:42.311
+Backend
+Log
+ sslNegotiation: 'postgres', 
+07:41:42.311
+Backend
+Log
+ _ending: false, 
+07:41:42.311
+Backend
+Log
+ _emitMessage: false, 
+07:41:42.311
+Backend
+Log
+ _connecting: true, 
+07:41:42.311
+Backend
+Log
+ [Symbol(shapeMode)]: false, 
+07:41:42.311
+Backend
+Log
+ [Symbol(kCapture)]: false 
+07:41:42.311
+Backend
+Log
+ }, 
+07:41:42.311
+Backend
+Log
+ _queryQueue: [], 
+07:41:42.311
+Backend
+Log
+ _sentQueryQueue: [], 
+07:41:42.311
+Backend
+Log
+ pipeline: false, 
+07:41:42.311
+Backend
+Log
+ binary: false, 
+07:41:42.311
+Backend
+Log
+ processID: 47984, 
+07:41:42.311
+Backend
+Log
+ _repeat: null, 
+07:41:42.311
+Backend
+Log
+ _destroyed: true, 
+07:41:42.311
+Backend
+Log
+ [Symbol(refed)]: false, 
+07:41:42.311
+Backend
+Log
+ [Symbol(kHasPrimitive)]: false, 
+07:41:42.311
+Backend
+Log
+ [Symbol(asyncId)]: 1245, 
+07:41:42.311
+Backend
+Log
+ [Symbol(triggerId)]: 1234, 
+07:41:42.311
+Backend
+Log
+ [Symbol(kAsyncContextFrame)]: undefined 
+07:41:42.311
+Backend
+Log
+ }, 
+07:41:42.311
+Backend
+Log
+ saslSession: null, 
+07:41:42.311
+Backend
+Log
+ release: [Function (anonymous)], 
+07:41:42.311
+Backend
+Log
+ readyForQuery: true, 
+07:41:42.311
+Backend
+Log
+ hasExecuted: true, 
+07:43:37.672
+Backend
+Log
+ Starting build... 
+07:43:37.672
+Backend
+Log
+ $ vite build --minify false --sourcemap false --logLevel warn 

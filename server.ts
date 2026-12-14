@@ -8,7 +8,7 @@ import { GoogleGenAI, LiveServerMessage, Modality } from '@google/genai';
 import { desc, eq, asc } from 'drizzle-orm';
 import { createServer as createViteServer } from 'vite';
 
-import { db } from './src/db/index.ts';
+import { closePool, db } from './src/db/index.ts';
 import {
   bills,
   categories,
@@ -960,8 +960,19 @@ app.get('/api/reports', requireAuth, async (_req, res) => {
 // Create HTTP server for Express + WebSocket bridge
 const server = http.createServer(app);
 
-// WebSocket server for Gemini Live Speech-to-Speech Translation (`gemini-4-live-translate`)
-const wss = new WebSocketServer({ server, path: '/ws/translate' });
+// WebSocket servers routed manually via HTTP upgrade to avoid rejecting Vite's client socket
+const wss = new WebSocketServer({ noServer: true });
+const wssHmr = new WebSocketServer({ noServer: true });
+
+wssHmr.on('connection', (hmrWs) => {
+  hmrWs.send(JSON.stringify({ type: 'connected' }));
+  hmrWs.on('message', () => {
+    // Ignore keepalive/ping frames when HMR is disabled
+  });
+  hmrWs.on('error', () => {
+    // Ignore socket errors on noop HMR bridge
+  });
+});
 
 wss.on('connection', async (clientWs, req) => {
   let liveSession: Awaited<ReturnType<typeof liveAi.live.connect>> | null = null;
@@ -1092,12 +1103,36 @@ wss.on('connection', async (clientWs, req) => {
 // Mount Vite middleware in development or serve built dist/ in production
 const isProd = process.env.NODE_ENV === 'production';
 
+server.on('upgrade', (req, socket, head) => {
+  const url = new URL(req.url ?? '/', `http://${req.headers.host ?? 'localhost'}`);
+  const protocols = String(req.headers['sec-websocket-protocol'] ?? '')
+    .split(',')
+    .map((p) => p.trim());
+
+  if (url.pathname === '/ws/translate') {
+    wss.handleUpgrade(req, socket, head, (ws) => {
+      wss.emit('connection', ws, req);
+    });
+    return;
+  }
+
+  if (!isProd && protocols.includes('vite-hmr')) {
+    wssHmr.handleUpgrade(req, socket, head, (ws) => {
+      wssHmr.emit('connection', ws, req);
+    });
+    return;
+  }
+
+  socket.destroy();
+});
+
 async function startServer() {
   if (!isProd) {
     const vite = await createViteServer({
       server: {
         middlewareMode: true,
         hmr: false,
+        ws: false,
       },
       appType: 'spa',
     });
@@ -1114,6 +1149,14 @@ async function startServer() {
   server.listen(port, '0.0.0.0', () => {
     console.log(`Aurelia Bistro POS server running on http://0.0.0.0:${port}`);
   });
+
+  const shutdown = async () => {
+    server.close();
+    await closePool();
+    process.exit(0);
+  };
+  process.once('SIGTERM', () => void shutdown());
+  process.once('SIGINT', () => void shutdown());
 }
 
 startServer().catch((err) => {
