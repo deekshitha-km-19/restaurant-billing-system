@@ -2,6 +2,8 @@
 
 A full-stack Restaurant Point-of-Sale (POS) and GST Billing System priced in **Indian Rupees (`₹` / INR)**, built with **React**, **TypeScript**, **Tailwind CSS**, **Express**, **Drizzle ORM**, **Cloud SQL PostgreSQL**, **Firebase Authentication**, and real-time **Gemini Live Speech-to-Speech Counter Translation**.
 
+**Live Demo:** [Launch Aurelia Bistro POS](https://ais-pre-y32jki7lmwiqpegypdfne3-723421752846.asia-southeast1.run.app)
+
 ---
 
 ## Core Features
