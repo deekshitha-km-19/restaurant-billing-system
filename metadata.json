@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Bistro POS",
+  "description": "Enterprise Restaurant Billing System with Cloud SQL persistence, INR GST invoicing, and real-time Gemini Live speech-to-speech counter translation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
